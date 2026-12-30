@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' file:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+<title>拐個彎｜城市散步誌・海穗市特輯　虛構示範</title>
+</head>
+<body id="top">
+<svg class="defs" aria-hidden="true"><defs><symbol id="star" viewBox="0 0 32 32"><path d="M16 2l4.3 9.1 10.2 1.3-7.5 7 1.9 10.1-8.9-4.9-9 4.9 1.9-10.1-7.4-7 10.2-1.3Z"/></symbol></defs></svg>
+<a href="#map" class="skip">跳至散步地圖</a>
+<header class="wrap">
+ <div class="edition"><span>VOL. 01 <i></i> 海穗市特輯</span><small>虛構示範　/　AI 協助　/　非客戶委託</small></div>
+ <div class="headrow">
+ <h1><a href="#top"><img src="assets/dog.svg" width="155" height="73" alt=""><span>拐個彎</span><small>城市散步誌<b>CITY WALKS</b></small></a></h1>
+ <nav><a href="#map">散步地圖</a><a href="#stories">路上手記</a></nav>
+ <button id="saved" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#star"/></svg>收藏夾 <span id="quantity">0</span></button>
+ </div>
+</header>
+<main class="wrap">
+ <section id="map" tabindex="-1" aria-label="海穗市散步地圖">
+  <div class="atlas">
+   <div class="canvas">
+    <img src="assets/map.svg" alt="虛構海穗市街區，南臨海灣，市集在西側，北面是山丘公園" width="960" height="680">
+    <svg viewBox="0 0 960 680" aria-hidden="true" class="line"><path id="outside"/><path id="track"/></svg>
+    <div class="points" role="group" aria-label="地圖停靠點"><button>1</button><button>2</button><button>3</button></div>
+   </div>
+   <div class="caption" aria-live="polite"><strong id="stopname"></strong><p id="tip"></p></div>
+  </div>
+  <div class="routes">
+   <div class="rubric">WALKING MAP <span>／</span> 散步地圖</div>
+   <h2>今天往哪走<span>？</span></h2>
+   <p>選一條路線，點地圖上的數字看沿途風景。</p>
+   <div id="tracks" role="group" aria-label="切換散步路線"></div>
+   <div class="buttons"><button id="favRoute"></button><button id="openArticle" aria-haspopup="dialog">閱讀手記 ↗</button></div>
+   <small>虛構城市與路線，僅供本頁預覽，不適用導航。</small>
+  </div>
+ </section>
+ <section id="stories" aria-labelledby="articlesTitle">
+  <div class="byline"><h2 id="articlesTitle">路上手記</h2><span>FIELD NOTES</span><i></i><span>01 — 03</span></div>
+  <div class="stories"></div>
+ </section>
+</main>
+<footer><div class="wrap"><div><b>拐個彎　／　城市散步誌</b><p>虛構示範 · AI 協助 · 非客戶委託。圖文與地圖均為本案創作。</p>
+ <p>只在本頁暫存收藏，不收送個資、不下單、不付款。重新載入即清空。</p></div><a href="#top">回頁首 ↑</a></div></footer>
+<dialog aria-labelledby="dialogTitle" aria-describedby="safety">
+ <div class="dialogbar"><span>拐個彎　／　VOL. 01</span><button id="close" aria-label="關閉" autofocus>×</button></div>
+ <div id="view"></div>
+ <p id="safety">虛構示範，收藏只在本頁暫存。不收送個資、不下單、不付款。</p>
+</dialog>
+<p role="status" class="sr" id="status"></p>
+</body></html>
